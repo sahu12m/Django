@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-76)dsuxk%czr!gd$7f%)o$ke5a2mry$33s++o_v4bc*g9-pz@w
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['django.manmohan.site', 'localhost', '127.0.0.1']
+ALLOWED_HOSTS = ['dev.manmohan.site', 'localhost', '127.0.0.1']
 
 
 # Application definition
